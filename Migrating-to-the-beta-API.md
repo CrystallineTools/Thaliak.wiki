@@ -7,3 +7,4 @@ It's recommended that you read the [Terminology](https://github.com/avafloww/Tha
 tl;dr of major changes:
 - Version is now called Repo Version
 - Added Game Version
+- Repository no longer has a Patches relation - it has been replaced with a RepoVersions relation
