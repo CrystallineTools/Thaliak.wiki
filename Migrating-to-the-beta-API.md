@@ -8,3 +8,5 @@ tl;dr of major changes:
 - Version is now called Repo Version
 - Added Game Version
 - Repository no longer has a Patches relation - it has been replaced with a RepoVersions relation
+- PatchChains renamed to UpgradePaths
+  - Upgrade paths point to chains of repo versions, instead of chains of patches
